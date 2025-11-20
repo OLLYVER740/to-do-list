@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tareas Interactiva</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mi Lista de Tareas</h1>
+            <p>Organiza tu día de forma sencilla</p>
+        </header>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Escribe una nueva tarea..." maxlength="100">
+            <button id="addTaskBtn">Agregar Tarea</button>
+        </div>
+
+        <div class="stats">
+            <span id="totalTasks">Total: 0</span>
+            <span id="completedTasks">Completadas: 0</span>
+            <span id="pendingTasks">Pendientes: 0</span>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="pending">Pendientes</button>
+            <button class="filter-btn" data-filter="completed">Completadas</button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <div class="actions">
+            <button id="clearCompleted" class="secondary-btn">Limpiar Completadas</button>
+            <button id="clearAll" class="secondary-btn danger">Limpiar Todo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
